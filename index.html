@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FeeBook — Smart Tuition Fee Manager (Android)</title>
+  <meta name="description" content="FeeBook (Tuition Fee Manager) — Manage batches, students, monthly fees, advance carry-forward, reports, cloud sync & batch sharing in English and Hindi." />
+  <meta property="og:title" content="FeeBook — Tuition Fee Manager" />
+  <meta property="og:description" content="Tuition ki fees, batches, dues aur reports — sab kuch ek smart Android app me. Free cloud sync, English & Hindi." />
+  <meta property="og:image" content="assets/icon.png" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-mesh" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="assets/icon.png" alt="FeeBook App Icon" />
+        <span>FeeBook</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#screens" data-i18n="nav_screens">App Preview</a>
+        <a href="#calculator" data-i18n="nav_calc">Advance Calc</a>
+        <a href="#sharing" data-i18n="nav_sharing">Team Sharing</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button class="pill-btn" id="langToggle" aria-label="Switch Language">
+          🌐 <span id="langLabel">हिंदी</span>
+        </button>
+        <button class="pill-btn" id="themeToggle" aria-label="Switch Theme">
+          ☀️
+        </button>
+        <a href="https://github.com/amitraj1233/FeeBook/releases/latest/download/FeeBook.apk" class="btn btn-primary btn-sm" data-i18n="nav_download">
+          Download APK
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">
+          <span class="dot"></span>
+          <span data-i18n="hero_badge">v1.5.7+ • Free Android App • Cloud Sync</span>
+        </div>
+
+        <h1 data-i18n="hero_title">
+          Manage Tuition Fees <span class="gradient-text">Without Registers</span>
+        </h1>
+
+        <p class="hero-sub" data-i18n="hero_sub">
+          FeeBook helps tutors and coaching centers track batches, student fees, month-wise dues, advance payments, and reports — synced securely on Google Cloud with offline support.
+        </p>
+
+        <div class="hero-actions">
+          <a href="https://github.com/amitraj1233/FeeBook/releases/latest/download/FeeBook.apk" class="btn btn-primary">
+            ⬇ <span data-i18n="hero_cta_primary">Download FeeBook APK</span>
+          </a>
+          <a href="#screens" class="btn btn-ghost">
+            📱 <span data-i18n="hero_cta_secondary">Explore App Screens</span>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span>✅ <span data-i18n="meta_free">100% Free to Use</span></span>
+          <span>☁️ <span data-i18n="meta_cloud">Cloud + Offline Cache</span></span>
+          <span>🇮🇳 <span data-i18n="meta_lang">English &amp; हिंदी UI</span></span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="floating-card fc-1">
+          <div class="fc-icon">₹</div>
+          <div>
+            <div style="font-size:0.75rem;color:var(--text-muted);" data-i18n="fc1_label">Auto Carry-Forward</div>
+            <div data-i18n="fc1_val">Advance fees adjusted</div>
+          </div>
+        </div>
+
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <img src="assets/promo-2.jpeg" alt="FeeBook App Highlight" />
+          </div>
+        </div>
+
+        <div class="floating-card fc-2">
+          <div class="fc-icon">🔔</div>
+          <div>
+            <div style="font-size:0.75rem;color:var(--text-muted);" data-i18n="fc2_label">Real-time Sync</div>
+            <div data-i18n="fc2_val">Instant fee alerts</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Ribbon -->
+  <div class="stats-ribbon">
+    <div class="container stats-grid">
+      <div class="stat-card">
+        <div class="stat-value">4 Modes</div>
+        <div class="stat-label" data-i18n="stat_1">Cash, UPI, Bank &amp; Other</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">2 Languages</div>
+        <div class="stat-label" data-i18n="stat_2">Instant English / हिंदी</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">3 Roles</div>
+        <div class="stat-label" data-i18n="stat_3">Admin, Editor &amp; Viewer Sharing</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">Android 8+</div>
+        <div class="stat-label" data-i18n="stat_4">Material 3 Liquid-Glass UI</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag" data-i18n="feat_tag">Everything You Need</div>
+        <h2 data-i18n="feat_title">Built Specifically for Indian Tutors &amp; Coaching Centers</h2>
+        <p data-i18n="feat_sub">From per-student monthly fees to multi-teacher batch sharing, every feature saves hours of manual bookkeeping.</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3 data-i18n="f1_t">Smart Live Dashboard</h3>
+          <p data-i18n="f1_d">See active students, total batches, this month's collection, pending dues, and overall all-months pending at a glance.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🎓</div>
+          <h3 data-i18n="f2_t">Per-Student Custom Fees</h3>
+          <p data-i18n="f2_d">Set different monthly fees per student with father's name, phone number, join date, active/inactive status, and notes.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3 data-i18n="f3_t">Advance Carry-Forward</h3>
+          <p data-i18n="f3_d">Extra paid money automatically carries forward into upcoming months — zero manual calculation required.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🧾</div>
+          <h3 data-i18n="f4_t">Collector Tracking &amp; Modes</h3>
+          <p data-i18n="f4_d">Record Cash, UPI, Bank, or Other payments. Every entry logs who collected it (name + email) for full transparency.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">📈</div>
+          <h3 data-i18n="f5_t">Month &amp; Batch Reports</h3>
+          <p data-i18n="f5_d">View month-wise collections, batch-wise totals, and each student's all-months dues. Share reports in one tap.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">☁️</div>
+          <h3 data-i18n="f6_t">Cloud Sync + Offline Ready</h3>
+          <p data-i18n="f6_d">Works smoothly even without internet. All changes sync automatically to Firebase Firestore when back online.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3 data-i18n="f7_t">Active Devices &amp; Remote Logout</h3>
+          <p data-i18n="f7_d">See every phone logged into your account with Android version &amp; last active time, and remotely sign out any device.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">💾</div>
+          <h3 data-i18n="f8_t">One-Tap JSON Backup</h3>
+          <p data-i18n="f8_d">Export all batches, students, and payments to a portable JSON backup file and restore safely anytime.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🎨</div>
+          <h3 data-i18n="f9_t">Liquid-Glass Dark &amp; Light UI</h3>
+          <p data-i18n="f9_d">Modern Material 3 interface with System, Light, and Dark modes plus instant English / हिंदी language switching.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo Gallery (user-provided images) -->
+  <section id="screens">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag" data-i18n="scr_tag">App Highlights</div>
+        <h2 data-i18n="scr_title">FeeBook at a Glance</h2>
+        <p data-i18n="scr_sub">A quick look at FeeBook — the simple tuition fee manager for tutors and coaching centers.</p>
+      </div>
+
+      <div class="promo-gallery">
+        <button class="gallery-card" data-full="assets/promo-1.jpeg" aria-label="Open preview 1">
+          <img src="assets/promo-1.jpeg" alt="FeeBook promo highlight 1" loading="lazy" />
+        </button>
+        <button class="gallery-card" data-full="assets/promo-2.jpeg" aria-label="Open preview 2">
+          <img src="assets/promo-2.jpeg" alt="FeeBook promo highlight 2" loading="lazy" />
+        </button>
+        <button class="gallery-card" data-full="assets/promo-3.jpeg" aria-label="Open preview 3">
+          <img src="assets/promo-3.jpeg" alt="FeeBook promo highlight 3" loading="lazy" />
+        </button>
+      </div>
+      <p class="gallery-hint" data-i18n="gallery_hint">Tap any image to view full size.</p>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">✕</button>
+    <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="FeeBook preview full size" />
+  </div>
+  <!-- Interactive Advance Carry-Forward Calculator -->
+  <section id="calculator">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag" data-i18n="calc_tag">Signature Feature</div>
+        <h2 data-i18n="calc_title">Try Auto Advance Carry-Forward</h2>
+        <p data-i18n="calc_sub">When a student pays extra or lump-sum fees, FeeBook automatically distributes it across upcoming months.</p>
+      </div>
+
+      <div class="demo-box">
+        <div>
+          <div class="input-group">
+            <label for="monthlyFeeInput" data-i18n="calc_monthly">Monthly Fee (₹)</label>
+            <input type="number" id="monthlyFeeInput" value="300" min="1" />
+          </div>
+
+          <div class="input-group">
+            <label for="paidInput" data-i18n="calc_paid">Amount Paid Today (₹)</label>
+            <input type="number" id="paidInput" value="940" min="0" />
+            <div class="preset-row">
+              <button class="pill-btn preset-btn" data-fee="300" data-paid="940">₹300 fee → ₹940 paid</button>
+              <button class="pill-btn preset-btn" data-fee="500" data-paid="1250">₹500 fee → ₹1250 paid</button>
+              <button class="pill-btn preset-btn" data-fee="400" data-paid="1600">₹400 fee → ₹1600 paid</button>
+            </div>
+          </div>
+
+          <p id="calcSummary" style="color:var(--primary);font-weight:700;font-size:0.95rem;margin-top:12px;"></p>
+        </div>
+
+        <div class="month-pills" id="monthPills"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team / Batch Sharing -->
+  <section id="sharing">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag" data-i18n="share_tag">Collaborate Easily</div>
+        <h2 data-i18n="share_title">Share Batches With Co-Teachers &amp; Staff</h2>
+        <p data-i18n="share_sub">Invite assistants or co-teachers via email and control exactly what they can access — while tracking who collected every rupee.</p>
+      </div>
+
+      <div class="roles-grid">
+        <div class="role-card">
+          <span class="role-badge role-admin">Admin</span>
+          <h3 data-i18n="r1_t">Full Control</h3>
+          <ul>
+            <li data-i18n="r1_1">Add, edit &amp; delete students and payments</li>
+            <li data-i18n="r1_2">Manage batch settings &amp; permissions</li>
+            <li data-i18n="r1_3">Full collector tracking visibility</li>
+          </ul>
+        </div>
+
+        <div class="role-card">
+          <span class="role-badge role-editor">Editor</span>
+          <h3 data-i18n="r2_t">Day-to-Day Operations</h3>
+          <ul>
+            <li data-i18n="r2_1">Add new students &amp; update details</li>
+            <li data-i18n="r2_2">Collect fees with auto collector tag</li>
+            <li data-i18n="r2_3">Owner retains batch deletion control</li>
+          </ul>
+        </div>
+
+        <div class="role-card">
+          <span class="role-badge role-viewer">Viewer</span>
+          <h3 data-i18n="r3_t">Read-Only Access</h3>
+          <ul>
+            <li data-i18n="r3_1">View student list &amp; fee status</li>
+            <li data-i18n="r3_2">Check month-wise dues &amp; collections</li>
+            <li data-i18n="r3_3">Zero accidental edits or deletions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">FAQ</div>
+        <h2 data-i18n="faq_title">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q">
+            <span data-i18n="q1">Does FeeBook work offline without internet?</span>
+            <span class="faq-chevron">▾</span>
+          </button>
+          <div class="faq-a" data-i18n="a1">
+            Yes! FeeBook caches your batches, students, and payments locally so you can open and check data offline. Whenever internet connects, Firebase Firestore syncs automatically.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span data-i18n="q2">Is my data safe if I change or reset my phone?</span>
+            <span class="faq-chevron">▾</span>
+          </button>
+          <div class="faq-a" data-i18n="a2">
+            Yes. Your data is tied to your Google or Email/Password account in Google Cloud Firestore. Simply sign in on your new phone and all your data restores instantly — plus you can keep JSON backups anytime.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span data-i18n="q3">Does FeeBook charge fake dues for months before a student joined?</span>
+            <span class="faq-chevron">▾</span>
+          </button>
+          <div class="faq-a" data-i18n="a3">
+            No. Fee history and due calculations start strictly from each student's join month, so newly joined students never show fake previous-month dues.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span data-i18n="q4">How do app updates work without Play Store?</span>
+            <span class="faq-chevron">▾</span>
+          </button>
+          <div class="faq-a" data-i18n="a4">
+            FeeBook has built-in auto-update detection. Whenever a newer APK is published, you get an in-app "Update available" popup to download and install right over your existing app without losing any data.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom CTA -->
+  <section>
+    <div class="container">
+      <div class="cta-banner">
+        <h2 data-i18n="cta_title">Ready to Simplify Your Tuition Accounting?</h2>
+        <p data-i18n="cta_sub">Download FeeBook APK free and set up your batches and students in under 2 minutes.</p>
+        <div class="hero-actions" style="justify-content:center;margin-bottom:0;">
+          <a href="https://github.com/amitraj1233/FeeBook/releases/latest/download/FeeBook.apk" class="btn btn-primary">
+            ⬇ <span data-i18n="cta_btn">Download Latest FeeBook APK</span>
+          </a>
+          <a href="https://www.instagram.com/amitraj1233" target="_blank" rel="noopener" class="btn btn-ghost">
+            💬 <span data-i18n="cta_contact">Contact on Instagram</span>
+          </a>
+        </div>
+        <div class="cta-specs" data-i18n="cta_specs">
+          Android 8.0+ (API 26) • Made by Amit • DM for support
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 FeeBook — Tuition Fee Manager • Made by Amit</div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/amitraj1233" target="_blank" rel="noopener" data-i18n="foot_contact">Instagram DM</a>
+        <a href="privacy.html" data-i18n="foot_privacy">Privacy Policy</a>
+        <a href="#features" data-i18n="nav_features">Features</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
